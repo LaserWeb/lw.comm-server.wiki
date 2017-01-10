@@ -1,4 +1,4 @@
-**lw.comm-server** is the unified communications server for LaserWeb. It is the gateway between the machnine and the LaserWeb application and cares about all different interfaces & firmware specific protocols.
+**lw.comm-server** is the unified communications server for LaserWeb. It is the gateway between the machnine and the application and cares about all different interfaces & firmware specific protocols.
 
 The clients doesn't have to care about the machine controller and firmware (as far as possible).
 
