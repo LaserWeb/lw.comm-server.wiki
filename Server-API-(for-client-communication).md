@@ -23,7 +23,7 @@ Commands from client to server:
 * closePort - Close machine connection
 
 Events from server to client:
-* config - Config file from server
+* serverConfig - Config file from server
 * interfaces - List of supported interfaces
 * activeInterface - The active interface
 * ports - List of available USB/Serial ports
