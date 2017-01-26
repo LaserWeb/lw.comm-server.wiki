@@ -31,6 +31,7 @@ Events from server to client:
 * activeBaudRate - The active BaudRate
 * activeIP - The active IP (incl. :port)
 * connectStatus - Actual connection status
+* error - Error reported from server
 * firmware - Firmware and version of the connected machine
 * data - Deliver data response from machine controller (ex: position data...)
 * feedOverride - Actual feed override value
