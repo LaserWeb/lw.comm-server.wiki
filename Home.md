@@ -1,11 +1,11 @@
-**lw.comm-server** is the unified communications server for LaserWeb. It is the gateway between the machnine and the frontend and cares about all different interfaces & firmware specific protocols.
+## lw.comm-server - unified communications server for LaserWeb4
 
-The clients doesn't have to care about the machine controller and firmware (as far as possible).
+**lw.comm-server** is the unified communications server for LaserWeb. It is the gateway between the machnine and the frontend and cares about all different interfaces & firmware specific protocols, so the clients doesn't have to care about the machine controller and firmware (as far as possible).
 
-lw.comm-server is based on nodejs 6.x
+lw.comm-server is based on nodejs 6.x.
 
 ## Communication structure
-![Communication diagram](https://cloud.githubusercontent.com/assets/5457949/21324280/5f98ba8c-c621-11e6-978d-2691500f1cbf.png)
+![Communication diagram](https://github.com/LaserWeb/lw.comm-server/blob/master/doc/communications-diagram.jpg)
 
 The frontend communicates with the server over websockets. Details about the API can be found in the wiki. 
 The server supports several interfaces to communicate with machines.
@@ -23,3 +23,6 @@ The server supports several interfaces to communicate with machines.
 * Grbl (actual version)
 * Smoothieware (actual version of firmware-cnc.bin)
 * TinyG (actual version)
+
+
+Please check the wiki for details about the API.
