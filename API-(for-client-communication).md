@@ -1,9 +1,16 @@
 The client (webpage) communicates with lw.comm-server through websockets.  
 Multiple clients can connect to the same server at the same time, but the server can only connect one machine at a time via USB, Serial, Telnet or WebSocket (ESP8266).
 
-Websocket communication is asynchonous, which means client sends command to server and gets the response (if any) back via websocket event.
+Websocket communication is asynchonous, which means a client sends a command to server and gets the response (if any) back via websocket event.
 
-Commands from client to server:
+Right after websocket connection, the client gets a bunch of response events like:
+* List of supported interfaces
+* List of available serial ports
+* Actual port or IP (if connected)
+* Actual firmware (if connected)
+* Actual connect status (if connected)
+
+## Commands (client -> server)
 * firstLoad - Get initial config data
 * getInterfaces - Get list of supported interfaces
 * getPorts - Get list of available serial ports
@@ -16,13 +23,15 @@ Commands from client to server:
 * spindleOverride - Increase/decrease actual spindle speed / laser power
 * laserTest - Switch laser on (permanent or for given time)
 * jog - Execute jog move
+* setZero - Zero given axis (x, y, z or all)
+* gotoZero - Fast move axis to zero (x, y, z or all)
 * pause - Pause running job
 * unpause - Resume from pause
 * stop- Stop running job/command immediately
 * clearAlarm - Clear controller alarm
 * closePort - Close machine connection
 
-Events from server to client:
+## Events (server -> client)
 * serverConfig - Config file from server
 * interfaces - List of supported interfaces
 * activeInterface - The active interface
@@ -33,10 +42,12 @@ Events from server to client:
 * connectStatus - Actual connection status
 * error - Error reported from server
 * firmware - Firmware and version of the connected machine
-* data - Deliver data response from machine controller (ex: position data...)
+* data - Data response from machine controller (ex: position data, query responses...)
+* wpos - Position in work coordinates
+* mpos - Position in machine coordinates 
 * feedOverride - Actual feed override value
 * spindleOverride - Actual spindle / laser override value
-* laserTest - Laser Test status (0 or power)
+* laserTest - Laser Test status (power)
 * runStatus - Actual running status (run, hold, idle)
 * qCount - Actual lines in queue (on the server)
 
