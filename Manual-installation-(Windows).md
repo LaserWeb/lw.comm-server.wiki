@@ -45,9 +45,9 @@ To open the frontend on another computer:
 
 You should now see the software in the Chrome browser window.
 
-    Click the COM tab
-    Click on <Server Connection>
-    Enter server-IP:8000 into the Server-IP field
+    Click the Comms tab
+    Click on "Server Connection"
+    Enter your Server-IP:8000 into the Server-IP field
     Click connect
 
 You should get a green message "Server connected" in the Log area (bottom right).
