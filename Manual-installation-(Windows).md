@@ -1,6 +1,5 @@
-## Windows Installation
 The defaukt way to use LaserWeb4 is installing one of the binaries (see: https://github.com/LaserWeb/LaserWeb4-Binaries).
-This will install a Windows application which can be started by clicking an icon.
+This will install an application which can be started by clicking an icon.
 
 If you wish to manually install the server and run the frontend (website) on a separate PC, you can use the following instructions.
 
