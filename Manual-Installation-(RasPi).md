@@ -10,10 +10,11 @@ apt-get install -y nodejs
 ```
 npm -v
 ```
+NPM version should be >= 3.10.10
 ```
 node -v
 ```
-
+NodeJS version should be >= 6.9.4
 
 ### Install/update git
 
