@@ -38,7 +38,7 @@ cd /home/pi/lw.comm-server
 npm start   
 ```
 
-### Start to frontend
+### Start the frontend
 
 * Open Chrome (or Chromium) on any PC in your network.
 * Open URL RasPi-IP:8000
