@@ -31,9 +31,20 @@ cd lw.comm-server
 npm install
 ```
 
-### Manually start LaserWeb
+### Manually start the server
 
 ```
 cd /home/pi/lw.comm-server
 npm start   
 ```
+
+### Start to frontend
+
+* Open Chrome (or Chromium) on any PC in your network.
+* Open URL RasPi-IP:8000
+* Got to Comms
+* Click on "Server Connection"
+* Change Server-IP to `Raspi-IP:8000`
+* Click connect
+
+You should see a green message "Server connected" in the log area (bottom right)
