@@ -42,7 +42,7 @@ npm start
 ### Start the frontend
 
 * Open Chrome (or Chromium) on any PC in your network.
-* Open URL RasPi-IP:8000  (replace RasPi-IP with the IP of your RasPi)
+* Open URL `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
 * Got to Comms
 * Click on "Server Connection"
 * Change Server-IP to `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
