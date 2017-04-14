@@ -11,7 +11,7 @@ We are assuming from a vanilla Windows installation so your mileage may vary dep
 - Download and install **Node 6.x LTS** from https://nodejs.org/en/download/
 - Install Google Chrome if not already installed
 - Download and install **Git** for Windows from https://git-scm.com/download/win
-- Upgrade your Smoothie based controller to the edge build of the firmware (firmware-cnc.bin)  
+- Upgrade your Smoothie based controller to the edge build of **firmware-cnc.bin** 
   or GRBL based controller to [version 1.1f] (https://github.com/gnea/grbl/releases). LaserWeb wont work with old builds.
 
 ### LaserWeb install instructions:
