@@ -2,7 +2,7 @@ Start from a clean Rasbian image, on a Raspberry Pi 2 or 3
 
 Install Node  6.x
 ```
-curl -sL https://deb.nodesource.com/setup_6.x | bash -
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 apt-get install -y nodejs
 ```
 
