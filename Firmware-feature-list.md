@@ -12,6 +12,7 @@ These are the available features:
 * canDisableMotors
 * canFeedOverride
 * canSpindleOverride
+* canM4dynamicPWM
 * hasXAxes
 * hasYAxes
 * hasZAxes
