@@ -4,16 +4,16 @@ The host software can ask lw.comm-server for a list of firmware supported featur
 If a machine with a supported firmware is connected, an object with the feature-list will be returned (else null).
 
 These are the available features:
-* canPause
-* canResume
-* canStop
-* canReset
-* canHome
-* canDisableMotors
-* canFeedOverride
-* canSpindleOverride
-* canM4dynamicPWM
-* hasXAxes
-* hasYAxes
-* hasZAxes
-* hasAAxes
+* pause - true|false
+* resume - true|false
+* stop - true|false
+* reset - true|false
+* home - true|false
+* disableMotors - true|false
+* feedOverride - true|false
+* spindleOverride - true|false
+* dynamicPWM-M4 - true|false
+* xAxes - true|false
+* yAxes - true|false
+* zAxes - true|false
+* aAxes - true|false
