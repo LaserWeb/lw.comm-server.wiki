@@ -23,7 +23,8 @@ Right after websocket connection, the client gets a bunch of response events lik
 * feedOverride - Increase/decrease actual feed
 * spindleOverride - Increase/decrease actual spindle speed / laser power
 * laserTest - Switch laser on (permanent or for given time)
-* jog - Execute jog move
+* jog - Execute jog move (single axis)
+* jogTo - Execute jog move (multiple axes together)
 * setZero - Zero given axis (x, y, z or all)
 * gotoZero - Fast move axis to zero (x, y, z or all)
 * pause - Pause running job
