@@ -16,6 +16,7 @@ Right after websocket connection, the client gets a bunch of response events lik
 * getPorts - Get list of available serial ports
 * getConnectStatus - Get the actual interface status (status & serial port+baudrate or ip:port)
 * getFirmware - Get connected firmware and version
+* getFeatureList - Get a list of firmware supported features (not yet implemented)
 * connectTo - Connect to the machine via the given params
 * runJob - Send gcode file to server and then run the code
 * runCommand - Send one line of gcode to execute
