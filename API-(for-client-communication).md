@@ -32,6 +32,14 @@ Right after websocket connection, the client gets a bunch of response events lik
 * stop- Stop running job/command immediately
 * clearAlarm - Clear controller alarm
 * closePort - Close machine connection
+* lsSD - Get actual SD directory listing
+* cdSD - Change active SD directory
+* rmSD - Remove file from SD card
+* mvSD - Move/rename file
+* playSD - Run file from SD card 
+* abortSD - Stops an SD print immediately
+* suspendSD - Stops SD print once queue is empty
+* uploadSD - Upload file to SD card
 
 ## Events (server -> client)
 * serverConfig - Config file from server
