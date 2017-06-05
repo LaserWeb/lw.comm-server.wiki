@@ -37,7 +37,8 @@ Right after websocket connection, the client gets a bunch of response events lik
 * rmSD - Remove file from SD card
 * mvSD - Move/rename file
 * playSD - Run file from SD card 
-* abortSD - Stops an SD print immediately
+* pauseSD - Pause the SD print 
+* abortSD - Stops the SD print immediately
 * uploadSD - Upload file to SD card
 * progressSD - Shows progress of current SD play
 
