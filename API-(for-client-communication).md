@@ -40,6 +40,7 @@ Right after websocket connection, the client gets a bunch of response events lik
 * abortSD - Stops an SD print immediately
 * suspendSD - Stops SD print once queue is empty
 * uploadSD - Upload file to SD card
+* progressSD - Shows progress of current SD play
 
 ## Events (server -> client)
 * serverConfig - Config file from server
