@@ -13,7 +13,7 @@ These are the available features:
     disableMotors - true|false
     feedOverride - true|false
     spindleOverride - true|false
-    dynamicPWM-M4 - true|false
+    dynamicPwmM4 - true|false
     xAxes - true|false
     yAxes - true|false
     zAxes - true|false
