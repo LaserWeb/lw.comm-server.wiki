@@ -53,6 +53,7 @@ Right after websocket connection, the client gets a bunch of response events lik
 * connectStatus - Actual connection status
 * error - Error reported from server
 * firmware - Firmware and version of the connected machine
+* featureList - List of supportet features
 * data - Data response from machine controller (ex: position data, query responses...)
 * wpos - Position in work coordinates
 * mpos - Position in machine coordinates 
