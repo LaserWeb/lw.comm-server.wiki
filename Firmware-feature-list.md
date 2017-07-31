@@ -14,7 +14,7 @@ These are the available features:
     feedOverride - true|false
     spindleOverride - true|false
     dynamicPwmM4 - true|false
-    xAxes - true|false
-    yAxes - true|false
-    zAxes - true|false
-    aAxes - true|false
+    xAxis - true|false
+    yAxis - true|false
+    zAxis - true|false
+    aAxis - true|false
