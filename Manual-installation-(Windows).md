@@ -33,7 +33,7 @@ Start a windows command prompt by typing "cmd" in windows search.
 In the command prompt window type:
 
     cd \lw.comm-server
-    npm start
+    node server.js
 
 Note: NodeJS will ask you to grant it access the first time you run the server.
 
