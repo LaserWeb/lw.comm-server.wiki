@@ -24,7 +24,7 @@ Right after websocket connection, the client gets a bunch of response events lik
 * spindleOverride - Increase/decrease actual spindle speed / laser power
 * laserTest - Switch laser on (permanent or for given time)
 * jog - Execute jog move (single axis) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L809))
-* jogTo - Execute jog move (multiple axes together)
+* jogTo - Execute jog move (multiple axes together) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L822))
 * setZero - Zero given axis (x, y, z or all)
 * gotoZero - Fast move axis to zero (x, y, z or all)
 * pause - Pause running job
