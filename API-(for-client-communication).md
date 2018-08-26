@@ -34,6 +34,7 @@ Right after websocket connection, the client gets a bunch of response events lik
 * resetMachine - Reset controler ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L861))
 * clearAlarm - Clear controller alarm ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L717))
 * closePort - Close machine connection ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L487))
+### Planned (not yet implemented):
 * lsSD - Get actual SD directory listing
 * cdSD - Change active SD directory
 * rmSD - Remove file from SD card
