@@ -17,13 +17,13 @@ Right after websocket connection, the client gets a bunch of response events lik
 * getConnectStatus - Get the actual interface status (status & serial port+baudrate or ip:port)
 * getFirmware - Get connected firmware and version
 * [getFeatureList](https://github.com/LaserWeb/lw.comm-server/wiki/Firmware-feature-list) - Get a list of firmware supported features
-* connectTo - Connect to the machine via the given params
+* connectTo(interface, port, [baud]) - Connect to the machine via the given params ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L455))
 * runJob - Send gcode file to server and then run the code
 * runCommand - Send one line of gcode to execute
 * feedOverride - Increase/decrease actual feed
 * spindleOverride - Increase/decrease actual spindle speed / laser power
 * laserTest - Switch laser on (permanent or for given time)
-* jog - Execute jog move (single axis)
+* jog - Execute jog move (single axis) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L809))
 * jogTo - Execute jog move (multiple axes together)
 * setZero - Zero given axis (x, y, z or all)
 * gotoZero - Fast move axis to zero (x, y, z or all)
