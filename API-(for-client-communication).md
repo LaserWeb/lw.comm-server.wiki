@@ -18,19 +18,19 @@ Right after websocket connection, the client gets a bunch of response events lik
 * getFirmware - Get connected firmware and version
 * [getFeatureList](https://github.com/LaserWeb/lw.comm-server/wiki/Firmware-feature-list) - Get a list of firmware supported features
 * connectTo(interface, port, [baud]) - Connect to the machine via the given params ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L455))
-* runJob - Send gcode file to server and then run the code
-* runCommand - Send one line of gcode to execute
-* feedOverride - Increase/decrease actual feed
-* spindleOverride - Increase/decrease actual spindle speed / laser power
-* laserTest - Switch laser on (permanent or for given time)
+* runJob - Send gcode file to server and then run the code ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L640))
+* runCommand - Send one line of gcode to execute ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L622))
+* feedOverride - Increase/decrease actual feed ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L835))
+* spindleOverride - Increase/decrease actual spindle speed / laser power ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L848))
+* laserTest - Switch laser on (permanent or for given time) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L796))
 * jog - Execute jog move (single axis) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L809))
 * jogTo - Execute jog move (multiple axes together) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L822))
-* setZero - Zero given axis (x, y, z or all)
-* gotoZero - Fast move axis to zero (x, y, z or all)
-* pause - Pause running job
-* unpause - Resume from pause
-* stop- Stop running job/command immediately
-* clearAlarm - Clear controller alarm
+* setZero - Zero given axis (x, y, z or all) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L731))
+* gotoZero - Fast move axis to zero (x, y, z or all) ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L744))
+* pause - Pause running job ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L662))
+* unpause - Resume from pause ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L679))
+* stop- Stop running job/command immediately ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L697))
+* clearAlarm - Clear controller alarm ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L717))
 * closePort - Close machine connection
 * lsSD - Get actual SD directory listing
 * cdSD - Change active SD directory
