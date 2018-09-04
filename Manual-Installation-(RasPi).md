@@ -1,4 +1,4 @@
-Start from a clean Rasbian image, on a Raspberry Pi 2 or 3
+Start from a clean image of Raspbian Jessie, on a Raspberry Pi 2 or 3
 
 Install Node  6.x
 ```
