@@ -35,15 +35,15 @@ Right after websocket connection, the client gets a bunch of response events lik
 * clearAlarm - Clear controller alarm ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L717))
 * closePort - Close machine connection ([example JS](https://github.com/LaserWeb/LaserWeb4/blob/dev-es6/src/components/com.js#L487))
 ### not yet tested:
-* lsSD - Get actual SD directory listing
-* cdSD - Change active SD directory
-* rmSD - Remove file from SD card
-* mvSD - Move/rename file
-* playSD - Run file from SD card 
-* pauseSD - Pause the SD print 
-* abortSD - Stops the SD print immediately
-* uploadSD - Upload file to SD card
-* progressSD - Shows progress of current SD play
+* sd.ls - Get actual SD directory listing
+* sd.cd - Change active SD directory
+* sd.rm - Remove file from SD card
+* sd.mv - Move/rename file
+* sd.play - Run file from SD card 
+* sd.pause - Pause the SD print 
+* sd.abort - Stops the SD print immediately
+* sd.upload - Upload file to SD card
+* sd.progress - Shows progress of current SD play
 
 ## Events (server -> client)
 * serverConfig - Config file from server
