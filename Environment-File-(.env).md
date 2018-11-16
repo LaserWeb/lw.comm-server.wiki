@@ -2,7 +2,7 @@ To configure some parameters of lw.comm-server, you can place an .env file into 
 
 The following params are available:
 * WEB_PORT (the port for the webserver and websocket API)
-* VERBOSE_LEVEL (debug messages in console, 0 is minimum and 3 is maximum)
+* VERBOSE_LEVEL (debug messages in console, 0 is off and 3 is maximum)
 * LOG_LEVEL (debug messages to log file, 0 is off and 3 is maximum)
 * RESET_ON_CONNECT (should we send a reset command to the controller on each connect, 0 or 1)
 * DRO_DECIMALS (how many decimal digits should the DRO show)
