@@ -23,4 +23,11 @@ Example (with defaults):
     SMOOTHIE_WAIT_TIME=1
     TINYG_WAIT_TIME=1
 
-(all times are in seconds)
+(all wait times in seconds)
+
+This is the process for auto detecting the firmware:
+1. Wait for GRBL_WAIT_TIME to get the grbl welcome string
+2. Send "version\n" and wait for SMOOTHIE_WAIT_TIME to get the Smoothieware firmware string
+3. Send "{fb:n}\n" and wait for TINYG_WAIT_TIME to get the TinyG firmware string
+4. Send "M115\n" and wait for the rest of FIRMWARE_WAIT_TIME to get the Marlin firmware string
+5. Timeout to "No supported firmware detected"
