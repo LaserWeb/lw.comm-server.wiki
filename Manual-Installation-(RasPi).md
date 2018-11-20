@@ -1,6 +1,6 @@
 Start from a clean image of Raspbian Jessie, on a Raspberry Pi 2 or 3
 
-Install Node  6.x
+### Install Node  6.x
 ```
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 apt-get install -y nodejs
@@ -36,37 +36,77 @@ npm install
 
 ```
 cd /home/pi/lw.comm-server
-npm start   
+node server.js   
 ```
 
-### Start the frontend
+You should get the following console response:
+```
+> lw.comm-server@4.0.132 start /home/pi/lw.comm-server
+> node server.js
 
-* Open Chrome (or Chromium) on any PC in your network.
-* Open URL `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
-* Click on Comms tab
-* Click on "Server Connection"
-* Change Server-IP to `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
-* Click connect
+***************************************************************
+        ---- LaserWeb Comm Server 4.0.132 ----
+***************************************************************
+  Use  http://192.168.1.100:8000 to connect this server.
 
-You should see a green message "Server connected" in the log area (bottom right)
+* Updates:
+  Remember to check the commit log on
+  https://github.com/LaserWeb/lw.comm-server/commits/master
+  regularly, to know about updates and fixes, and then when ready
+  update accordingly by running git pull
+
+* Support:
+  If you need help / support, come over to
+  https://plus.google.com/communities/115879488566665599508
+***************************************************************
+```
+
+Press CTRL-C to stop the server.
+Now that you know it's working, you can setup the autostart of the service.
+
 
 ### Setup Systemd to automatically start the server
-First, open laserweb3.service in a text editor and correct the path for node according to your system (probably `/usr/bin/node` instead of `/usr/local/bin/node`).
-
-Then, execute the following console commands:
-
 ```
-cp /home/pi/LaserWeb3/laserweb3.service /etc/systemd/system/laserweb3.service
-sudo systemctl enable laserweb3.service
-sudo systemctl start laserweb3
-```
-You can check the status of LaserWeb with
-```
-sudo systemctl status laserweb3
-```
-You can restart LaserWeb with
-```
-sudo systemctl restart laserweb3
+sudo cp /home/pi/lw.comm-server/lw.comm-server.service /etc/systemd/system/lw.comm-server.service
+sudo systemctl enable lw.comm-server.service
+sudo systemctl start lw.comm-server
 ```
 
-The logs will get added to /var/log/syslog
+You can check the status of the server with
+```
+sudo systemctl status lw.comm-server
+```
+You can restart the server with
+```
+sudo systemctl restart lw.comm-server
+```
+You can stop the server with
+```
+sudo systemctl stop lw.comm-server
+```
+(The logs will get added to /var/log/syslog)  
+
+
+### Start the frontend  
+(doesn't work on the Raspi itself, you have to use a PC with Windows, Linux or OSX)
+```
+    Connect your machine to one of the USB ports
+    Open Chrome (or Chromium) on any PC in your network.
+    Open URL `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
+    Click on Comms tab
+    Click on "Server Connection"
+    Change Server-IP to `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
+    Click connect
+```
+-> You should see a green message "Server connected" in the log area at bottom right.
+```
+    Set the "Machine Connection" dropdown to USB
+    Choose the correct serial port in the "USB / Serial Port" dropdown (ex. /dev/ttyACM0)
+    Check that the baud rate is set to 115200
+    Click connect below
+```
+-> You should get a green message "Machine connected"  in the log area, followed by a green line with the detected firmware.
+If you get some red messages insted of the green firmware line, you probably have selected the wrong port or the firmware is not supported.
+
+
+You can now proceed with Initial Configuration.
