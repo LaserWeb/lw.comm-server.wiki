@@ -87,8 +87,19 @@ sudo systemctl stop lw.comm-server
 (The logs will get added to /var/log/syslog)  
 
 
-### Start the frontend  
-(doesn't work on the Raspi itself, you have to use a PC with Windows, Linux or OSX)
+### Start the frontend 
+Install the LaserWeb4 executable on your Windows, OSX or Linux PC. This way you get the lastest frontend version.
+```
+    Connect your machine to one of the USB ports
+    Start the LaserWeb4 app
+    Click on Comms tab
+    Click on "Server Connection"
+    Change Server-IP to `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
+    Click connect
+```
+-> You should see a green message "Server connected" in the log area at bottom right.
+
+Alternatively you can use the frontend without installing the executable (older version):
 ```
     Connect your machine to one of the USB ports
     Open Chrome (or Chromium) on any PC in your network.
@@ -99,6 +110,8 @@ sudo systemctl stop lw.comm-server
     Click connect
 ```
 -> You should see a green message "Server connected" in the log area at bottom right.
+
+Then:
 ```
     Set the "Machine Connection" dropdown to USB
     Choose the correct serial port in the "USB / Serial Port" dropdown (ex. /dev/ttyACM0)
