@@ -1,1 +1,1 @@
-For support: Please join the Google+ Community [LaserWeb](https://plus.google.com/u/0/communities/115879488566665599508)
+This project is maintained by volunteers. I am sure the developers would be thankful for any sort of donation, they put in an incredible amount of effort into this project.
