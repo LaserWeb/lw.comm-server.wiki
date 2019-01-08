@@ -14,15 +14,17 @@ The server supports several interfaces to communicate with machines.
 
 ### Implemented:
 * Serial over **USB**
+* **Telnet** over Network (or WLAN)
 * Websocket to **ESP8266** (as WLAN to serial gateway)
 
-### Planned:
-* **Telnet** over Network (for Smoothieware olny)
-
 ## Supported firmwares
-* Grbl (actual version)
+* Grbl (ATmega328/Arduino)
+* Grbl MEGA RAMPS (Arduino MEGA 2560 + RAMPS)
+* Grbl-LPC (for LPC1769 boards like C3d, Smoothieboard, MKS SBASE, Azteeg)
 * Smoothieware (actual version of firmware-cnc.bin)
 * TinyG (actual version)
-
+* MarlinKimbra (not finished)
+* Marlin (not finished)
+* RepRapFirmware (not finished)
 
 Please check the wiki for details about the API.
