@@ -10,7 +10,7 @@ apt-get install -y nodejs
 ```
 npm -v
 ```
-NPM version should be >= 3.10.10
+NPM version should be >= 6.4.1
 ```
 node -v
 ```
