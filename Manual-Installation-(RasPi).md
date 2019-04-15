@@ -6,15 +6,15 @@ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 apt-get install -y nodejs
 ```
 
-### Confirm you have the correct Node version
-```
-npm -v
-```
-NPM version should be >= 6.4.1
+### Confirm you have the correct Node and npm version
 ```
 node -v
 ```
 NodeJS version should be >= 10.15.1
+npm -v
+```
+NPM version should be >= 6.4.1
+```
 
 ### Install/update git
 
