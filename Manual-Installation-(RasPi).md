@@ -15,7 +15,6 @@ NodeJS version should be >= 10.15.1
 npm -v
 ```
 NPM version should be >= 6.4.1
-```
 
 ### Install/update git
 
