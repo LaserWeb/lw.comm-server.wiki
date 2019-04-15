@@ -7,8 +7,8 @@ If you wish to manually install the server and run the frontend (website) on a s
 We are assuming from a vanilla Windows installation so your mileage may vary depending on things you already have installed. If you find conflicts, please let us know via a GitHub Issue.
 
 ### Prerequisites:
-- Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 6 LTS
-- Download and install **Node 6.x LTS** from https://nodejs.org/en/download/
+- Uninstall old versions of node.js (version 0.12 etc) - we are going to need a clean install of Node 10 LTS
+- Download and install **Node 10.x LTS** from https://nodejs.org/en/download/
 - Install Google Chrome if not already installed
 - Download and install **Git** for Windows from https://git-scm.com/download/win
 - Upgrade your Smoothie based controller to the edge build of **firmware-cnc.bin** 
