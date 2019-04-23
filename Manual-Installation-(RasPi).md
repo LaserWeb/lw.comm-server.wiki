@@ -67,7 +67,16 @@ Now that you know it's working, you can setup the autostart of the service.
 
 ### Setup Systemd to automatically start the server
 ```
-sudo cp /home/pi/lw.comm-server/lw.comm-server.service /etc/systemd/system/lw.comm-server.service
+# Move to the directory with the .service file
+cd ~/lw.comm-server/
+
+# Create the symlink
+sudo ln -s `pwd`/lw.comm-server.service /etc/systemd/system
+
+# Reload the service files so the system knows about this new one
+sudo systemctl daemon-reload
+
+# Enable and start the service
 sudo systemctl enable lw.comm-server.service
 sudo systemctl start lw.comm-server
 ```
