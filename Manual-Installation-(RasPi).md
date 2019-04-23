@@ -41,7 +41,7 @@ node server.js
 
 You should get the following console response:
 ```
-> lw.comm-server@4.0.132 start /home/pi/lw.comm-server
+> lw.comm-server@4.0.133 start /home/pi/lw.comm-server
 > node server.js
 
 ***************************************************************
