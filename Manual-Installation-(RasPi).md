@@ -132,7 +132,7 @@ If you get some red messages insted of the green firmware line, you probably hav
 
 ### Reset on connect
 
-Some boards need a reset command after connecting (or will disconnect after a few seconds). To do that, you have to create a file called ".env" (nothing in front of the dot!) in the installation folder with the following content:
+Some boards need a reset command after connecting (or will disconnect after a few seconds). To do that, you have to create a file called ".env" (nothing in front of the dot!) in the installation folder of the server with the following content:
 ```
 RESET_ON_CONNECT=1
 ```
