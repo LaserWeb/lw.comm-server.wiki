@@ -96,7 +96,7 @@ sudo systemctl stop lw.comm-server
 (The logs will get added to /var/log/syslog)  
 
 
-### Istall & start the frontend 
+### Install & start the frontend 
 Install the LaserWeb4 executable on your Windows, OSX or Linux PC. This way you get the lastest frontend version.
 ```
     Connect your machine to one of the USB ports
@@ -130,7 +130,7 @@ Then:
 -> You should get a green message "Machine connected"  in the log area, followed by a green line with the detected firmware.
 If you get some red messages insted of the green firmware line, you probably have selected the wrong port or the firmware is not supported.
 
-### Reset on Connect
+### Reset on connect
 
 Some boards need a reset command after connecting (or will disconnect after a few seconds). To do that, you have to create a file called ".env" (nothing in front of the dot!) in the installation folder with the following content:
 ```
