@@ -24,7 +24,7 @@ Start a windows command prompt by typing "cmd" in windows search. Then:
 
 If you get errors on `npm install` you could try `npm install serialport`. If done, try `npm install` again. If it still doesn't work, open an issue.
 
-(Note: We tested on SerialPort v6.2.2 - if you have issues make sure that you use the same)
+(Note: We tested on SerialPort v7.1.5 - if you have issues make sure that you use the same)
 
 The software is now installed.
 
