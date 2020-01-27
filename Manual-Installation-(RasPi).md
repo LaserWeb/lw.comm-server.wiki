@@ -10,7 +10,7 @@ apt-get install -y nodejs
 ```
 node -v
 ```
-NodeJS version should be >= 10.15.1 (but must be 10.x.x!)
+NodeJS version should be >= 10.15.1 (and < V11!)
 ```
 npm -v
 ```
