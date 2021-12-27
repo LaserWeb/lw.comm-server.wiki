@@ -1,8 +1,8 @@
 Start from a clean image of Raspbian Jessie, on a Raspberry Pi 2 or 3
 
-### Install Node  10.x
+### Install Node  12.x
 ```
-curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
 apt-get install -y nodejs
 ```
 
@@ -10,7 +10,7 @@ apt-get install -y nodejs
 ```
 node -v
 ```
-NodeJS version should be >= 10.15.1 (and < V11!)
+NodeJS version should be >= 12.22.5 (and < V13!)
 ```
 npm -v
 ```
@@ -41,11 +41,11 @@ node server.js
 
 You should get the following console response:
 ```
-> lw.comm-server@4.0.133 start /home/pi/lw.comm-server
+> lw.comm-server@4.0.139 start /home/pi/lw.comm-server
 > node server.js
 
 ***************************************************************
-        ---- LaserWeb Comm Server 4.0.133 ----
+        ---- LaserWeb Comm Server 4.0.139 ----
 ***************************************************************
   Use  http://192.168.1.100:8000 to connect this server.
 
