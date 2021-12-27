@@ -14,7 +14,7 @@ NodeJS version should be >= 12.22.5 (and < V13!)
 ```
 npm -v
 ```
-NPM version should be >= 6.4.1
+NPM version should be >= 6.14.15
 
 ### Install/update git
 
