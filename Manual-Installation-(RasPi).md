@@ -1,4 +1,4 @@
-Start from a clean image of Raspbian Jessie, on a Raspberry Pi 2 or 3
+Start from a clean image of Raspbian Buster or Bullseye, on a Raspberry Pi 2, 3 or 4 (should also work with Jessie)
 
 ### Install Node  12.x
 ```
@@ -41,11 +41,8 @@ node server.js
 
 You should get the following console response:
 ```
-> lw.comm-server@4.0.139 start /home/pi/lw.comm-server
-> node server.js
-
 ***************************************************************
-        ---- LaserWeb Comm Server 4.0.139 ----
+        ---- LaserWeb Comm Server 4.1.000 ----
 ***************************************************************
   Use  http://192.168.1.100:8000 to connect this server.
 
