@@ -15,6 +15,7 @@ npm -v
 ```
 NPM version should be >= 6.14.15
 
+
 ### Install git
 ```
 sudo apt-get install git
@@ -22,7 +23,7 @@ sudo apt-get install git
 
 ### Install Chromium
 ```
-apt install chromium
+sudo apt install chromium
 ```
 
 ### Download & install LaserWeb
@@ -30,7 +31,8 @@ apt install chromium
 cd /home/pi
 git clone https://github.com/LaserWeb/lw.comm-server.git
 cd lw.comm-server
-npm install
+sudo npm audit fix
+sudo npm install
 ```
 
 ### Manually start the server
@@ -92,6 +94,7 @@ sudo systemctl stop lw.comm-server
 ```
 (The logs will get added to /var/log/syslog)  
 
+
 ### USB access rights
 On most Linux distros you need to give your user "dialout" rights to be able to access a USB/serial port.
 The following command adds a user to the dialout group:
@@ -99,6 +102,7 @@ The following command adds a user to the dialout group:
 sudo adduser username dialout
 ```
 Replace "username" with the name of the user that wants to use LaserWeb.
+
 
 ### Start the frontend
 * Connect your machine to one of the USB ports
