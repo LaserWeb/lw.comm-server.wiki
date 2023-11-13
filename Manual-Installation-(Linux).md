@@ -115,11 +115,10 @@ Then:
 -> You should get a green message "Machine connected"  in the log area, followed by a green line with the detected firmware.
 If you get some red messages insted of the green firmware line, you probably have selected the wrong port or the firmware is not supported.
 
-**HINT:** On some Linux distros you need to give your user "dialout" rights to be able to access the USB serial port.
-
-### Reset on connect
-
-Some boards need a reset command after connecting (or will disconnect after a few seconds). To do that, you can edit the file called "config.js" in the installation folder of the server and change the following line accordingly:
+### USB access rights###
+On most Linux distros you need to give your user "dialout" rights to be able to access a USB/serial port.
+The following command adds a user to the dialout group:
 ```
-RESET_ON_CONNECT=1
+sudo adduser username dialout
 ```
+Replace "username" with the name of the user that wants to use LaserWeb.
