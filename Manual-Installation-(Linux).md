@@ -1,7 +1,8 @@
 ### Install Node  12.x
 ```
+sudo apt-get update
 curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
-apt-get install -y nodejs
+sudo apt-get install -y nodejs
 ```
 
 ### Confirm you have the correct Node and npm version
@@ -14,13 +15,17 @@ npm -v
 ```
 NPM version should be >= 6.14.15
 
-### Install/update git
+### Install git
 ```
-sudo apt-get update
 sudo apt-get install git
 ```
 
-### Download LaserWeb
+### Install Chromium
+```
+apt install chromium
+```
+
+### Download & install LaserWeb
 ```
 cd /home/pi
 git clone https://github.com/LaserWeb/lw.comm-server.git
@@ -88,25 +93,14 @@ sudo systemctl stop lw.comm-server
 (The logs will get added to /var/log/syslog)  
 
 
-### Start the frontend 
+### Start the frontend
 ```
     Connect your machine to one of the USB ports
-    Start the LaserWeb4 app
+    Open Chrome (or Chromium) on the LaserWeb server or any other PC in your network.
+    Open the URL `serverIP:8000`  (replace serverIP with the IP of your LaserWeb server)
     Click on Comms tab
     Click on "Server Connection"
-    Change Server-IP to `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
-    Click connect
-```
--> You should see a green message "Server connected" in the log area at bottom right.
-
-Alternatively you can use the frontend without installing the executable (older version):
-```
-    Connect your machine to one of the USB ports
-    Open Chrome (or Chromium) on any PC in your network.
-    Open URL `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
-    Click on Comms tab
-    Click on "Server Connection"
-    Change Server-IP to `RasPi-IP:8000`  (replace RasPi-IP with the IP of your RasPi)
+    Change Server-IP to `serverIP:8000`  (replace serverIP with the IP of your LaserWeb server)
     Click connect
 ```
 -> You should see a green message "Server connected" in the log area at bottom right.
@@ -114,16 +108,18 @@ Alternatively you can use the frontend without installing the executable (older 
 Then:
 ```
     Set the "Machine Connection" dropdown to USB
-    Choose the correct serial port in the "USB / Serial Port" dropdown (ex. /dev/ttyACM0)
-    Check that the baud rate is set to 115200
+    Choose the correct serial port in the "USB / Serial Port" dropdown (e.g. /dev/ttyACM0)
+    Check that the baud rate is set correctly (as in the firmware)
     Click connect below
 ```
 -> You should get a green message "Machine connected"  in the log area, followed by a green line with the detected firmware.
 If you get some red messages insted of the green firmware line, you probably have selected the wrong port or the firmware is not supported.
 
+**HINT:** On some Linux distros you need to give your user "dialout" rights to be able to access the USB serial port.
+
 ### Reset on connect
 
-Some boards need a reset command after connecting (or will disconnect after a few seconds). To do that, you have to create a file called ".env" (nothing in front of the dot!) in the installation folder of the server with the following content:
+Some boards need a reset command after connecting (or will disconnect after a few seconds). To do that, you can edit the file called "config.js" in the installation folder of the server and change the following line accordingly:
 ```
 RESET_ON_CONNECT=1
 ```
