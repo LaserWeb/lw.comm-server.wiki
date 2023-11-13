@@ -99,9 +99,9 @@ sudo systemctl stop lw.comm-server
 On most Linux distros you need to give your user "dialout" rights to be able to access a USB/serial port.
 The following command adds a user to the dialout group:
 ```
-sudo adduser username dialout
+sudo adduser {username} dialout
 ```
-Replace "username" with the name of the user that wants to use LaserWeb.
+Replace {username} with the name under which the LaserWeb server is running.
 
 
 ### Start the frontend
