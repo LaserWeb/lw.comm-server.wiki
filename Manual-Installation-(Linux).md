@@ -115,7 +115,7 @@ Then:
 -> You should get a green message "Machine connected"  in the log area, followed by a green line with the detected firmware.
 If you get some red messages insted of the green firmware line, you probably have selected the wrong port or the firmware is not supported.
 
-### USB access rights###
+### USB access rights
 On most Linux distros you need to give your user "dialout" rights to be able to access a USB/serial port.
 The following command adds a user to the dialout group:
 ```
