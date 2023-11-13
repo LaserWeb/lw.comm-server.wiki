@@ -101,7 +101,7 @@ The following command adds a user to the dialout group:
 ```
 sudo adduser {username} dialout
 ```
-Replace {username} with the name under which the LaserWeb server is running.
+Replace {username} with the user under which the LaserWeb server is running.
 
 
 ### Start the frontend
@@ -116,11 +116,10 @@ Replace {username} with the name under which the LaserWeb server is running.
 -> You should see a green message "Server connected" in the log area at bottom right.
 
 Then:
-```
-    Set the "Machine Connection" dropdown to USB
-    Choose the correct serial port in the "USB / Serial Port" dropdown (e.g. /dev/ttyACM0)
-    Check that the baud rate is set correctly (as in the firmware)
-    Click connect below
-```
+* Set the "Machine Connection" dropdown to USB
+* Choose the correct serial port in the "USB / Serial Port" dropdown (e.g. /dev/ttyACM0)
+* Check that the baud rate is set correctly (as in the firmware)
+* Click connect below
+
 -> You should get a green message "Machine connected" in the log area, followed by a green line with the detected firmware.
 If you get some red messages insted of the green firmware line, you probably have selected the wrong port or the firmware is not supported.
